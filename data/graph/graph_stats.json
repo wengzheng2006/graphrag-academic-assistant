@@ -1,0 +1,177 @@
+{
+  "papers": 8734,
+  "nodes": 8542,
+  "edges": 153557,
+  "density": 0.00421,
+  "components": 1,
+  "largest_component": 8542,
+  "mean_degree": 35.953,
+  "median_degree": 25.0,
+  "papers_with_entities": 8733,
+  "mean_entities_per_paper": 13.41,
+  "top_nodes_by_df": [
+    {
+      "label": "advanced graph neural networks",
+      "df": 3307
+    },
+    {
+      "label": "graph neural network",
+      "df": 1146
+    },
+    {
+      "label": "complex network analysis techniques",
+      "df": 1113
+    },
+    {
+      "label": "knowledge graph",
+      "df": 1005
+    },
+    {
+      "label": "convolutional neural network",
+      "df": 936
+    },
+    {
+      "label": "graph embedding",
+      "df": 790
+    },
+    {
+      "label": "recommender systems and techniques",
+      "df": 785
+    },
+    {
+      "label": "domain adaptation and few-shot learning",
+      "df": 722
+    },
+    {
+      "label": "anomaly detection techniques and applications",
+      "df": 647
+    },
+    {
+      "label": "convolutional network",
+      "df": 573
+    },
+    {
+      "label": "graph convolutional network",
+      "df": 536
+    },
+    {
+      "label": "multimodal machine learning applications",
+      "df": 521
+    },
+    {
+      "label": "computational drug discovery methods",
+      "df": 504
+    },
+    {
+      "label": "representation learning",
+      "df": 457
+    },
+    {
+      "label": "adversarial robustness in machine learning",
+      "df": 448
+    },
+    {
+      "label": "bioinformatics and genomic networks",
+      "df": 446
+    },
+    {
+      "label": "machine learning in materials science",
+      "df": 444
+    },
+    {
+      "label": "message passing",
+      "df": 442
+    },
+    {
+      "label": "anomaly detection",
+      "df": 440
+    },
+    {
+      "label": "transformer",
+      "df": 438
+    }
+  ],
+  "top_nodes_by_degree": [
+    {
+      "label": "advanced graph neural networks",
+      "degree": 3659
+    },
+    {
+      "label": "graph neural network",
+      "degree": 1683
+    },
+    {
+      "label": "complex network analysis techniques",
+      "degree": 1597
+    },
+    {
+      "label": "convolutional neural network",
+      "degree": 1499
+    },
+    {
+      "label": "knowledge graph",
+      "degree": 1383
+    },
+    {
+      "label": "recommender systems and techniques",
+      "degree": 1173
+    },
+    {
+      "label": "graph embedding",
+      "degree": 1135
+    },
+    {
+      "label": "domain adaptation and few-shot learning",
+      "degree": 1064
+    },
+    {
+      "label": "computational drug discovery methods",
+      "degree": 897
+    },
+    {
+      "label": "convolutional network",
+      "degree": 896
+    },
+    {
+      "label": "message passing",
+      "degree": 880
+    },
+    {
+      "label": "anomaly detection techniques and applications",
+      "degree": 878
+    },
+    {
+      "label": "graph convolutional network",
+      "degree": 840
+    },
+    {
+      "label": "multimodal machine learning applications",
+      "degree": 836
+    },
+    {
+      "label": "machine learning in materials science",
+      "degree": 830
+    },
+    {
+      "label": "attention network",
+      "degree": 735
+    },
+    {
+      "label": "bioinformatics and genomic networks",
+      "degree": 724
+    },
+    {
+      "label": "transformer",
+      "degree": 720
+    },
+    {
+      "label": "graph theory and algorithms",
+      "degree": 684
+    },
+    {
+      "label": "task",
+      "degree": 671
+    }
+  ],
+  "graph_sha256": "f70729ec5dc06c346735a39c6876488057fe6680c44735c163f80c6aa6ac0b66"
+}

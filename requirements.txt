@@ -1,0 +1,4 @@
+# Python 3.10+
+# The retrieval pipeline uses only the Python standard library.
+# Generation and LLM-as-Judge call an OpenAI-compatible chat API.
+# No embedding library or embedding model is used.

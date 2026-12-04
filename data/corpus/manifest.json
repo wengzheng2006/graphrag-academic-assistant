@@ -1,0 +1,132 @@
+{
+  "project": "Intent-aware GraphRAG academic assistant",
+  "domain": "Graph Neural Networks",
+  "source": "Acemap public work-search API",
+  "api": "https://acemap.info/api/v1/work/search",
+  "access_date": "2026-11-25",
+  "collected_at_utc": "2026-11-29T09:55:15+00:00",
+  "seed_queries": 43,
+  "pages_per_query": 8,
+  "page_size": 50,
+  "queries_with_custom_pages": 13,
+  "api_rows": 12517,
+  "unique_papers": 8734,
+  "duplicate_rows": 3783,
+  "papers_with_abstract": 6473,
+  "papers_with_open_access": 5086,
+  "papers_with_pdf": 5341,
+  "year_min": 1965,
+  "year_max": 2025,
+  "year_median": 2022.0,
+  "api_pages": 253,
+  "api_failures": [],
+  "papers_sha256": "9a6651d38e6f853c4d2786a6769c7c600534006a11c39bbcf87ed766d11ca524",
+  "papers_by_query": {
+    "Chebyshev spectral graph convolutional network": 50,
+    "DeepWalk": 50,
+    "DimeNet molecular graph": 50,
+    "Directional Message Passing for Molecular Graphs": 50,
+    "GNN explainability": 400,
+    "Graph Transformers survey": 50,
+    "GraphPrompt": 6,
+    "Graphormer": 48,
+    "LINE large-scale information network embedding": 50,
+    "LightGCN": 24,
+    "Spectral Networks and Deep Locally Connected Networks on Graphs": 30,
+    "TransE knowledge graph embedding": 50,
+    "Translating Embeddings for Modeling Multi-relational Data": 9,
+    "dynamic graph learning": 400,
+    "equivariant graph neural network": 400,
+    "graph adversarial attack": 400,
+    "graph anomaly detection": 400,
+    "graph attention network": 400,
+    "graph classification": 400,
+    "graph contrastive learning": 400,
+    "graph convolutional network": 400,
+    "graph embedding": 400,
+    "graph foundation model": 400,
+    "graph neural network": 400,
+    "graph neural network survey": 400,
+    "graph pooling": 400,
+    "graph prompt learning": 400,
+    "graph reasoning": 400,
+    "graph representation learning": 400,
+    "graph retrieval augmented generation": 400,
+    "graph self-supervised learning": 400,
+    "graph transformer": 400,
+    "heterogeneous graph neural network": 400,
+    "hypergraph neural network": 400,
+    "knowledge graph embedding": 400,
+    "knowledge graph reasoning": 400,
+    "link prediction": 400,
+    "message passing neural network": 400,
+    "molecular graph neural network": 400,
+    "node classification": 400,
+    "node2vec": 50,
+    "spectral graph neural network": 400,
+    "temporal graph neural network": 400
+  },
+  "top_venues": [
+    {
+      "venue": "arXiv (Cornell University)",
+      "count": 1036
+    },
+    {
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "count": 282
+    },
+    {
+      "venue": "Lecture notes in computer science",
+      "count": 281
+    },
+    {
+      "venue": "2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "count": 246
+    },
+    {
+      "venue": "Knowledge-Based Systems",
+      "count": 178
+    },
+    {
+      "venue": "IEEE Transactions on Knowledge and Data Engineering",
+      "count": 154
+    },
+    {
+      "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+      "count": 133
+    },
+    {
+      "venue": "Neurocomputing",
+      "count": 126
+    },
+    {
+      "venue": "Expert Systems with Applications",
+      "count": 109
+    },
+    {
+      "venue": "Information Sciences",
+      "count": 109
+    },
+    {
+      "venue": "IEEE Access",
+      "count": 106
+    },
+    {
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "count": 90
+    },
+    {
+      "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+      "count": 86
+    },
+    {
+      "venue": "2021 IEEE/CVF International Conference on Computer Vision (ICCV)",
+      "count": 86
+    },
+    {
+      "venue": "Pattern Recognition",
+      "count": 85
+    }
+  ],
+  "license_note": "Bibliographic metadata collected from Acemap for non-commercial coursework; rights remain with the original publishers."
+}
